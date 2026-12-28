@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "sovereign-a2a-gateway": {
+      "url": "${SOVEREIGN_A2A_MCP_URL:-http://127.0.0.1:8087/mcp}",
+      "headers": {
+        "X-A2A-Version": "1.1.0-rc"
+      }
+    },
+    "global-task-ssot": {
+      "url": "${GLOBAL_TASK_SSOT_MCP_URL:-http://127.0.0.1:28099/mcp}"
+    },
+    "oace-capability-router": {
+      "url": "${OACE_MCP_URL:-http://127.0.0.1:9989/mcp}"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sovereign-a2a-mesh",
+  "displayName": "Sovereign A2A Mesh",
+  "version": "1.1.0",
+  "description": "Zero-Python Antigravity plugin for A2A v1.0.1/v1.1.0-rc (lf.a2a.v1) multi-agent orchestration, Desktop Sensory Mesh DAG pipelines, Global Task SSoT CRDT with WORM SHA-256 verification, and quota-optimized swarm routing.",
+  "author": {
+    "name": "Biogenom Sovereign Lab",
+    "url": "https://a2a-protocol.org"
+  },
+  "homepage": "https://github.com/needaccforwhonix/a2a-agent-plugins",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/needaccforwhonix/a2a-agent-plugins"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "a2a",
+    "lf.a2a.v1",
+    "agent2agent",
+    "crdt",
+    "ssot",
+    "worm",
+    "desktop-sensory-mesh",
+    "quota-optimization",
+    "no-python",
+    "sovereign"
+  ],
+  "skills": [
+    "skills/sovereign-a2a-mesh",
+    "skills/global-task-ssot"
+  ],
+  "rules": [
+    "rules/sovereign-a2a-invariants.md"
+  ],
+  "hooks": "hooks.json",
+  "mcp": "mcp_config.json",
+  "suggestedPrompts": [
+    "Inspect an A2A v1.1 agent card and dispatch a streaming SendStreamingMessage task with quota-optimized routing",
+    "Merge divergent worker task states into the Global Task SSoT CRDT and verify the WORM SHA-256 hash chain",
+    "Design a Desktop Sensory to Parallel DAG to lossless CRDT Merge pipeline using lf.a2a.v1 and a2a-cli"
+  ]
+}
